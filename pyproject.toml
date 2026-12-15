@@ -1,0 +1,12 @@
+[project]
+name = "galah-przybylski-analogs-2026"
+version = "1.0.0"
+description = "Seven refereed Przybylski's Star analogs in GALAH DR3/DR4 1D HERMES spectra and Gaia DR4"
+requires-python = ">=3.10"
+dependencies = [
+    "astropy>=6.0",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pytest>=8.0",
+]
