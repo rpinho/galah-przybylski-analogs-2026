@@ -1,5 +1,7 @@
 # Seven Refereed Przybylski's Star Analogs in GALAH DR3/DR4 & Gaia DR4 (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25245136.svg)](https://doi.org/10.5281/zenodo.25245136)
+
 **Status:** Independently checked candidates (`CLEAN_ROOM` referee verdict: `VERDICT: ACCEPT_WITH_EDITS`; all 4 required edits applied and verified; spectropolarimetry, NLTE synthesis, and TESS pulsation follow-up required for confirmation).
 
 This repository contains the reproducible code, vetted catalog tables, cached 1D HERMES rest-frame FITS spectra, diagnostic figures, full technical report ([REPORT.md](REPORT.md)), and independent blind referee audit ([REFEREE.md](REFEREE.md)) for **7 SIMBAD/VizieR-unreported Przybylski's Star (`HD 101065`) / extreme cool-Ap analog candidates** verified by matched-normal-twin 1D HERMES differential spectroscopy against a 36-pair normal-twin empirical null ceiling:
@@ -41,6 +43,10 @@ pip install astropy matplotlib numpy pandas pytest
 pytest -v
 python src/przybylski_hunt.py
 ```
+
+## Citation
+
+> Pinho, R. (2026). *Seven Refereed Przybylski's Star Analogs in GALAH DR3/DR4 1D HERMES Spectra and Gaia DR4 (3 Novel Skydex Targets + 4 Held-Out PR #1712 Peers)* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25245136 (Concept DOI: https://doi.org/10.5281/zenodo.25245135)
 
 ## AI-Assistance Disclosure
 
